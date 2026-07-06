@@ -1,0 +1,6 @@
+{
+  "name": "Smart Prosthetics",
+  "description": "Simple, smart prosthetics hero section featuring centered typography and clean white design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
